@@ -40,7 +40,7 @@ export default function JoganImpacts() {
           {/* Image */}
           <div className="relative w-full h-64 md:h-80">
             <Image
-              src="/impact2.jpg" // replace with your second image
+              src="/img2.jpg" // replace with your second image
               alt="Local business growth"
               fill
               className="object-cover rounded-lg"

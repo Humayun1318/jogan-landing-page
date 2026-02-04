@@ -12,7 +12,7 @@ import {} from // Social icons from Heroicons (you can customize or use SVGs)
 export default function Footer() {
   return (
     <footer className="bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-0 py-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-3 py-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           {/* Column 1: Logo + Description + Social */}
           <div className="relative -top-9">
@@ -34,7 +34,7 @@ export default function Footer() {
             <div className="flex items-center gap-4 text-2xl">
               {/* Social links: you can replace these with actual SVG logos if needed */}
               <a
-                href="#"
+                href="https://www.linkedin.com/company/jogan1/"
                 className="text-blue-700 hover:opacity-80 cursor-pointer "
               >
                 {/* LinkedIn SVG */}
@@ -48,7 +48,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="#"
+                href="https://www.facebook.com/share/1Di3Z8KqW4/?mibextid=wwXIfr"
                 className="text-blue-600 hover:opacity-80 cursor-pointer"
               >
                 {/* Facebook SVG */}
@@ -66,7 +66,7 @@ export default function Footer() {
                 className="text-pink-600 hover:opacity-80 cursor-pointer"
               >
                 {/* Instagram SVG */}
-                <svg
+                {/* <svg
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 24 24"
                   fill="currentColor"
@@ -75,18 +75,18 @@ export default function Footer() {
                   <path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.337 3.608 1.313.975.976 1.25 2.243 1.312 3.608.058 1.266.069 1.646.069 4.849 0 3.204-.012 3.584-.07 4.85-.062 1.366-.337 2.633-1.312 3.608-.975.975-2.242 1.25-3.608 1.312-1.266.058-1.646.069-4.85.069-3.204 0-3.584-.012-4.85-.07-1.366-.062-2.633-.337-3.608-1.312-.975-.975-1.25-2.242-1.312-3.608-.058-1.266-.069-1.646-.069-4.85 0-3.203.012-3.583.07-4.849.062-1.366.337-2.633 1.312-3.608.975-.975 2.242-1.25 3.608-1.312 1.266-.058 1.646-.069 4.85-.069zm0-2.163c-3.259 0-3.667.012-4.947.072-1.633.074-3.083.388-4.214 1.52-1.13 1.131-1.446 2.581-1.52 4.214-.06 1.28-.072 1.688-.072 4.947s.012 3.667.072 4.947c.074 1.633.389 3.083 1.52 4.214 1.131 1.13 2.581 1.446 4.214 1.52 1.28.06 1.688.072 4.947.072s3.667-.012 4.947-.072c1.633-.074 3.083-.389 4.214-1.52 1.13-1.131 1.446-2.581 1.52-4.214.06-1.28.072-1.688.072-4.947s-.012-3.667-.072-4.947c-.074-1.633-.389-3.083-1.52-4.214-1.131-1.131-2.581-1.446-4.214-1.52-1.28-.06-1.688-.072-4.947-.072z" />
                   <path d="M12 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.206 0-4-1.794-4-4s1.794-4 4-4 4 1.794 4 4-1.794 4-4 4z" />
                   <circle cx="18.406" cy="5.594" r="1.44" />
-                </svg>
+                </svg> */}
               </a>
               <a href="#" className="text-red-600 hover:opacity-80">
                 {/* YouTube SVG */}
-                <svg
+                {/* <svg
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 24 24"
                   fill="currentColor"
                   className="w-6 h-6"
                 >
                   <path d="M23.498 6.186c-.277-1.034-1.093-1.85-2.127-2.127-1.879-.502-9.371-.502-9.371-.502s-7.492 0-9.371.502c-1.034.277-1.85 1.093-2.127 2.127-.502 1.879-.502 5.796-.502 5.796s0 3.917.502 5.796c.277 1.034 1.093 1.85 2.127 2.127 1.879.502 9.371.502 9.371.502s7.492 0 9.371-.502c1.034-.277 1.85-1.093 2.127-2.127.502-1.879.502-5.796.502-5.796s0-3.917-.502-5.796zm-13.498 9.814v-8l6 4-6 4z" />
-                </svg>
+                </svg> */}
               </a>
             </div>
           </div>
